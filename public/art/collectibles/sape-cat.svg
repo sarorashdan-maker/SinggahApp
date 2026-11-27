@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240">
+  <defs>
+    <radialGradient id="g" cx="50%" cy="35%" r="70%">
+      <stop offset="0%" stop-color="#F59E0B" stop-opacity="0.42"/>
+      <stop offset="100%" stop-color="#451A03"/>
+    </radialGradient>
+  </defs>
+  <rect width="240" height="240" rx="36" fill="#090D16"/>
+  <rect x="8" y="8" width="224" height="224" rx="30" fill="url(#g)" stroke="#F59E0B" stroke-width="3"/>
+  <circle cx="120" cy="112" r="68" fill="#090D16" fill-opacity="0.45" stroke="#F59E0B" stroke-opacity="0.5" stroke-width="2" stroke-dasharray="6 5"/>
+  <polygon points="74,82 88,44 112,72" fill="#FDE68A" stroke="#F59E0B" stroke-width="3" stroke-linejoin="round"/>
+  <polygon points="166,82 152,44 128,72" fill="#FDE68A" stroke="#F59E0B" stroke-width="3" stroke-linejoin="round"/>
+  <ellipse cx="120" cy="116" rx="52" ry="45" fill="#FEF3C7" stroke="#F59E0B" stroke-width="3"/>
+  <circle cx="100" cy="110" r="7" fill="#090D16"/>
+  <circle cx="140" cy="110" r="7" fill="#090D16"/>
+  <circle cx="102" cy="108" r="2.3" fill="#FFFFFF"/>
+  <circle cx="142" cy="108" r="2.3" fill="#FFFFFF"/>
+  <polygon points="115,121 125,121 120,127" fill="#FB7185"/>
+  <path d="M112 132 Q120 139 128 132" fill="none" stroke="#090D16" stroke-width="2.5" stroke-linecap="round"/>
+  <line x1="54" y1="116" x2="82" y2="120" stroke="#94A3B8" stroke-width="2"/>
+  <line x1="54" y1="128" x2="82" y2="127" stroke="#94A3B8" stroke-width="2"/>
+  <line x1="186" y1="116" x2="158" y2="120" stroke="#94A3B8" stroke-width="2"/>
+  <line x1="186" y1="128" x2="158" y2="127" stroke="#94A3B8" stroke-width="2"/>
+  <circle cx="178" cy="62" r="22" fill="#090D16" stroke="#F59E0B" stroke-width="2.5"/>
+  <text x="178" y="70" text-anchor="middle" font-size="22">🪕</text>
+  <text x="120" y="204" text-anchor="middle" fill="#F8FAFC" font-family="system-ui,sans-serif" font-size="16" font-weight="800">Sape Cat</text>
+</svg>

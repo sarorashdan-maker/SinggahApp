@@ -1,0 +1,19 @@
+{
+  "name": "Singgah — Local Food & Heritage Discovery",
+  "short_name": "Singgah",
+  "description": "Explore Kuching heritage lanes and food trails, collect Kuching Cats, leave verified-visit reviews, and redeem local partner perks.",
+  "start_url": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#090D16",
+  "theme_color": "#090D16",
+  "categories": ["travel", "food", "games"],
+  "icons": [
+    {
+      "src": "/art/collectibles/waterfront-cat.svg",
+      "sizes": "192x192",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

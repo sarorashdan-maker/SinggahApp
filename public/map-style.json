@@ -1,0 +1,109 @@
+{
+  "version": 8,
+  "name": "Kuching Quest Dark Amber",
+  "metadata": {
+    "description": "Dark obsidian & amber heritage trail style using OpenFreeMap vector tiles"
+  },
+  "sources": {
+    "openmaptiles": {
+      "type": "vector",
+      "url": "https://tiles.openfreemap.org/planet"
+    }
+  },
+  "glyphs": "https://tiles.openfreemap.org/fonts/{fontstack}/{range}.pbf",
+  "layers": [
+    {
+      "id": "background",
+      "type": "background",
+      "paint": { "background-color": "#090D16" }
+    },
+    {
+      "id": "water",
+      "type": "fill",
+      "source": "openmaptiles",
+      "source-layer": "water",
+      "paint": { "fill-color": "#0E1D34" }
+    },
+    {
+      "id": "park",
+      "type": "fill",
+      "source": "openmaptiles",
+      "source-layer": "park",
+      "paint": { "fill-color": "#0D2426" }
+    },
+    {
+      "id": "landuse-residential",
+      "type": "fill",
+      "source": "openmaptiles",
+      "source-layer": "landuse",
+      "paint": { "fill-color": "#0D1322", "fill-opacity": 0.6 }
+    },
+    {
+      "id": "building",
+      "type": "fill",
+      "source": "openmaptiles",
+      "source-layer": "building",
+      "minzoom": 13,
+      "paint": {
+        "fill-color": "#151F33",
+        "fill-outline-color": "#1E2D47"
+      }
+    },
+    {
+      "id": "road-minor",
+      "type": "line",
+      "source": "openmaptiles",
+      "source-layer": "transportation",
+      "filter": ["in", "class", "minor", "service", "path", "track"],
+      "paint": {
+        "line-color": "#1E293B",
+        "line-width": ["interpolate", ["linear"], ["zoom"], 13, 1, 17, 4]
+      }
+    },
+    {
+      "id": "road-major",
+      "type": "line",
+      "source": "openmaptiles",
+      "source-layer": "transportation",
+      "filter": ["in", "class", "primary", "secondary", "tertiary", "trunk"],
+      "paint": {
+        "line-color": "#2A3954",
+        "line-width": ["interpolate", ["linear"], ["zoom"], 12, 1.5, 17, 7]
+      }
+    },
+    {
+      "id": "road-label",
+      "type": "symbol",
+      "source": "openmaptiles",
+      "source-layer": "transportation_name",
+      "minzoom": 14,
+      "layout": {
+        "symbol-placement": "line",
+        "text-field": "{name}",
+        "text-size": 10,
+        "text-font": ["Noto Sans Regular"]
+      },
+      "paint": {
+        "text-color": "#94A3B8",
+        "text-halo-color": "#090D16",
+        "text-halo-width": 1.2
+      }
+    },
+    {
+      "id": "place-label",
+      "type": "symbol",
+      "source": "openmaptiles",
+      "source-layer": "place",
+      "layout": {
+        "text-field": "{name}",
+        "text-size": 12,
+        "text-font": ["Noto Sans Bold"]
+      },
+      "paint": {
+        "text-color": "#FCD34D",
+        "text-halo-color": "#090D16",
+        "text-halo-width": 1.5
+      }
+    }
+  ]
+}

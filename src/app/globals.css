@@ -1,0 +1,73 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import "maplibre-gl/dist/maplibre-gl.css";
+
+:root {
+  color-scheme: dark;
+}
+
+html,
+body {
+  background-color: #050810;
+  color: #f8fafc;
+  overscroll-behavior: none;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.player-shell {
+  min-height: 100dvh;
+  max-width: 430px;
+  margin-left: auto;
+  margin-right: auto;
+  background-color: #090d16;
+  position: relative;
+  overflow-x: hidden;
+  box-shadow: 0 0 64px rgba(0, 0, 0, 0.85);
+}
+
+.holo-foil {
+  background: linear-gradient(
+    115deg,
+    rgba(245, 158, 11, 0.16) 0%,
+    rgba(253, 224, 71, 0.36) 24%,
+    rgba(20, 184, 166, 0.34) 48%,
+    rgba(251, 113, 133, 0.3) 72%,
+    rgba(245, 158, 11, 0.16) 100%
+  );
+  background-size: 250% 250%;
+  animation: foilShimmer 3s linear infinite;
+}
+
+@keyframes foilShimmer {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+/* Printable A6 Table Tent Standee */
+@media print {
+  body {
+    background: #ffffff !important;
+    color: #090d16 !important;
+  }
+  .no-print {
+    display: none !important;
+  }
+  .print-standee {
+    width: 105mm !important;
+    min-height: 148mm !important;
+    margin: 0 auto !important;
+    border: 2px solid #090d16 !important;
+    background: #ffffff !important;
+    color: #090d16 !important;
+    box-shadow: none !important;
+    page-break-inside: avoid;
+  }
+}
+
+.maplibregl-ctrl-attrib {
+  font-size: 10px !important;
+  opacity: 0.65 !important;
+}
