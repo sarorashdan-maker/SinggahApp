@@ -25,7 +25,7 @@ export default function MerchantOffersPage() {
   const [offerType, setOfferType] = useState<OfferType>("free_item");
   const [headline, setHeadline] = useState("");
   const [terms, setTerms] = useState("");
-  const [discountValue, setDiscountValue] = useState("RM4.50");
+  const [discountValue, setDiscountValue] = useState("MYR 4.50");
   const [dailyCap, setDailyCap] = useState(25);
   const [maxPerUser, setMaxPerUser] = useState(1);
   const [validDays, setValidDays] = useState(7);

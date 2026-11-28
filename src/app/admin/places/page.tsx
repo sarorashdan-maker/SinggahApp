@@ -263,7 +263,7 @@ export default function AdminPlacesCrudPage() {
 
         <section className="rounded-2xl border border-white/10 bg-[#0F172A] p-4">
           <h2 className="mb-3 text-xs font-black uppercase tracking-wider text-slate-300">
-            Partner Merchants ({merchants.length}) · Admin CPA Rates
+            Partner Merchants ({merchants.length}) · Admin CPA Rates (MYR)
           </h2>
           <div className="max-h-80 overflow-y-auto divide-y divide-white/5 text-xs">
             {merchants.map((m) => (

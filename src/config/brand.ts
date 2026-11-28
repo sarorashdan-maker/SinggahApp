@@ -4,8 +4,8 @@ export const BRAND = {
   siteUrl: process.env.NEXT_PUBLIC_SITE_URL || "http://localhost:3000",
   mapStyleUrl: process.env.NEXT_PUBLIC_MAP_STYLE_URL || "/map-style.json",
   devToolsEnabled: process.env.NEXT_PUBLIC_ENABLE_DEV_TOOLS === "true",
-  currencyCode: "MYR",
-  currencySymbol: "RM",
+  currencyCode: process.env.NEXT_PUBLIC_CURRENCY_CODE || "MYR",
+  currencySymbol: process.env.NEXT_PUBLIC_CURRENCY_SYMBOL || "MYR",
   city: "Kuching",
   region: "Sarawak",
   colors: {
@@ -28,7 +28,7 @@ export function stripVoucherPrefix(input: string): string {
   return clean.startsWith(prefix) ? clean.slice(prefix.length) : clean;
 }
 
-/** Formats MYR sen (stored in *_cents columns per schema) as "RM1.50" */
+/** Formats MYR sen (stored in *_cents columns per schema) as "MYR 1.50" */
 export function formatMYR(sen: number): string {
-  return `${BRAND.currencySymbol}${(sen / 100).toFixed(2)}`;
+  return `${BRAND.currencySymbol} ${(sen / 100).toFixed(2)}`;
 }

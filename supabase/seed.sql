@@ -85,11 +85,11 @@ on conflict (quest_id, place_id) do nothing;
 insert into offers (id, merchant_id, place_id, offer_type, headline, terms, discount_value, daily_cap, max_per_user, voucher_valid_days, is_active) values
   ('o0000001-0000-4000-8000-000000000001','m0000001-0000-4000-8000-000000000001','p0000001-0000-4000-8000-000000000006','percent_off','15% off woven pua bookmark or pouch','Valid on in-studio handmade crafts. One per visitor.','15%',25,1,7,true),
   ('o0000001-0000-4000-8000-000000000002','m0000001-0000-4000-8000-000000000002','p0000001-0000-4000-8000-000000000007','secret_menu','Priority slot in the next sape session','Includes 10-min hands-on mini lesson with resident luthier.','VIP',15,1,7,true),
-  ('o0000001-0000-4000-8000-000000000003','m0000001-0000-4000-8000-000000000003','p0000001-0000-4000-8000-000000000008','free_item','Free Teh Tarik with any toast set','Dine-in only. Show live counter verification at payment.','RM4.50',25,1,7,true),
-  ('o0000001-0000-4000-8000-000000000004','m0000001-0000-4000-8000-000000000004','p0000001-0000-4000-8000-000000000009','free_item','Free kuih with any kek lapis box','Valid on full or mini box purchases.','RM5.00',30,1,7,true),
-  ('o0000001-0000-4000-8000-000000000005','m0000001-0000-4000-8000-000000000005','p0000001-0000-4000-8000-000000000010','free_item','Free Sarawak pepper sampler','With any RM15 spice purchase.','RM6.00',25,1,7,true),
-  ('o0000001-0000-4000-8000-000000000006','m0000001-0000-4000-8000-000000000006','p0000001-0000-4000-8000-000000000011','free_item','Extra prawns on your Sarawak laksa','Valid on regular or special bowl while stocks last.','RM4.00',20,1,7,true),
-  ('o0000001-0000-4000-8000-000000000007','m0000001-0000-4000-8000-000000000007','p0000001-0000-4000-8000-000000000012','free_item','Free cookie with any coffee','Valid for hot or iced specialty coffee orders.','RM6.50',25,1,7,true)
+  ('o0000001-0000-4000-8000-000000000003','m0000001-0000-4000-8000-000000000003','p0000001-0000-4000-8000-000000000008','free_item','Free Teh Tarik with any toast set','Dine-in only. Show live counter verification at payment.','MYR 4.50',25,1,7,true),
+  ('o0000001-0000-4000-8000-000000000004','m0000001-0000-4000-8000-000000000004','p0000001-0000-4000-8000-000000000009','free_item','Free kuih with any kek lapis box','Valid on full or mini box purchases.','MYR 5.00',30,1,7,true),
+  ('o0000001-0000-4000-8000-000000000005','m0000001-0000-4000-8000-000000000005','p0000001-0000-4000-8000-000000000010','free_item','Free Sarawak pepper sampler','With any MYR 15 spice purchase.','MYR 6.00',25,1,7,true),
+  ('o0000001-0000-4000-8000-000000000006','m0000001-0000-4000-8000-000000000006','p0000001-0000-4000-8000-000000000011','free_item','Extra prawns on your Sarawak laksa','Valid on regular or special bowl while stocks last.','MYR 4.00',20,1,7,true),
+  ('o0000001-0000-4000-8000-000000000007','m0000001-0000-4000-8000-000000000007','p0000001-0000-4000-8000-000000000012','free_item','Free cookie with any coffee','Valid for hot or iced specialty coffee orders.','MYR 6.50',25,1,7,true)
 on conflict (id) do nothing;
 
 -- Off-Peak Lure Windows (MYT)
